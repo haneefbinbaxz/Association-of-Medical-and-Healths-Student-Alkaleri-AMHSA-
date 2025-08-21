@@ -1,0 +1,2 @@
+# Association-of-Medical-and-Healths-Student-Alkaleri-AMHSA-
+Create a website for AMHSA with modern design and consistent branding. Key features: homepage, about, registration, membership system, admin dashboard, news/updates, and contact page. Admin dashboard should have secure login, member management, content management, and document verification. Prioritize security with secure database storage and passw
